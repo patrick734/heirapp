@@ -11,13 +11,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    heir: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    heir: "0xA839dfc173d0606dd758A349677D573289aDA1e0" as `0x${string}` | "",
+    feeVault: "0x3D4eeBE22D9EAD7d222fBBfE649ca6239C7EB43c" as `0x${string}` | "",
     /** The $HEIR token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Heir was deployed at. */
-  deployBlock: 0,
+  deployBlock: 19144091,
 
   /** ElyNames on Elysium, for typing heirs as name.ely and showing names next to wallets. */
   elyNames: {

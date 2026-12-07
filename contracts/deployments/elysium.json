@@ -1,0 +1,10 @@
+{
+  "chainId": 99901,
+  "deployBlock": 19144091,
+  "owner": "0xBaC5f15076C43621bAf13cb4b1CC6Bb0d10D1823",
+  "treasury": "0xBaC5f15076C43621bAf13cb4b1CC6Bb0d10D1823",
+  "HeirFeeVault": "0x3D4eeBE22D9EAD7d222fBBfE649ca6239C7EB43c",
+  "Heir": "0xA839dfc173d0606dd758A349677D573289aDA1e0",
+  "feeBps": 100,
+  "token": ""
+}
